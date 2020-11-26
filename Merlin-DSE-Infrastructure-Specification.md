@@ -18,37 +18,34 @@ The figure shows the detail description of the infrastructure implementation. Th
 
 # Project organization
 Here we define how a DSE project should be organized. Basically, we define a general, extensible project structure so that it is easy for each module to put their intermediate files and outputs.
-Project
-config.json (from user)
-src (copied from user)
-result.db: Generated when the DSE is finished, including the explored results.
-logs: All DSE running logs.
-evaluate: The working space for DSE evaluator, including Merlin projects being evaluated and backup projects.
-outputs: The DSE final outputs.
+* Project
+> * config.json (from user)
+> * src (copied from user)
+> * result.db: Generated when the DSE is finished, including the explored results.
+> * logs: All DSE running logs.
+> * evaluate: The working space for DSE evaluator, including Merlin projects being evaluated and backup projects.
+> * outputs: The DSE final outputs.
 # Development Environment
-We attempt to use Python 3.6+ as the target version.
-A good reference about migrating from Python 2 to Python 3. This would be useful when re-using current DSE code: https://docs.python.org/3/howto/pyporting.html
-We use setup.py to create the DSE Python package.
-We use Sphinx to create documents, so formatted comments in the code is the must.
-We can develop and test the infrastructure locally with IDEs such as VS Code or PyCharm (the case without actual running Merlin).
-We provide a Docker file to encourage users to run DSE in a container.
-Development Guideline
-The coding style is based on Python PEP8 standard.
-We use pylint and mypy to maintain coding style, but it can be flexible by discussions.
-The max length of each line is 100 characters.
-The indent size is 4 spaces and no tab is allowed.
-Testing Environment
+* We attempt to use Python 3.6+ as the target version.
+> * A good reference about migrating from Python 2 to Python 3. This would be useful when re-using current DSE code: https://docs.python.org/3/howto/pyporting.html
+* We use setup.py to create the DSE Python package.
+* We use Sphinx to create documents, so formatted comments in the code is the must.
+* We can develop and test the infrastructure locally with IDEs such as VS Code or PyCharm (the case without actual running Merlin).
+* We provide a Docker file to encourage users to run DSE in a container.
+# Development Guideline
+* The coding style is based on Python PEP8 standard.
+> * We use pylint and mypy to maintain coding style, but it can be flexible by discussions.
+* The max length of each line is 100 characters.
+* The indent size is 4 spaces and no tab is allowed.
+# Testing Environment
 We are going to use Python packages to help testing.
-Test Item
-Package
-Test Item
-Package
-Unit and integration test	pytest
-Code coverage	pytest-cov
-Coding style	pylint
-Type checking	mypy
-Version compatibility	tox
-Detail Specifications
+|Test Item | Package|
+|Unit and integration test |	pytest|
+ |Code coverage	| pytest-cov |
+ |Coding style	| pylint |
+ |Type checking	| mypy |
+ | Version compatibility |	tox |
+# Detail Specifications
 How to Use
 Module: Analyzer
 Module: Database
