@@ -10,8 +10,9 @@ This is the main page of Merlin DSE specifications
 > * Scenario 2: After running DSE once, user wants to add one more factor number to an existing parallel pragma.
 * We will still put the required Merlin passes in the Merlin compiler for now and directly launch mars_opt to use them.
 # Infrastructure overview
+![](docs/images/system_diag.png)
 The figure shows the overall infrastructure abstraction. It is easy to be read and understood.
-
+![](docs/images/system_struct.png)
 The figure shows the detail description of the infrastructure implementation. This could be a reference for developers.
 
 # Project organization
