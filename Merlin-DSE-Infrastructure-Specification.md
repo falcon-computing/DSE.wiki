@@ -40,6 +40,7 @@ Here we define how a DSE project should be organized. Basically, we define a gen
 # Testing Environment
 We are going to use Python packages to help testing.
 |Test Item | Package|
+|----------|--------|
 |Unit and integration test |	pytest|
  |Code coverage	| pytest-cov |
  |Coding style	| pylint |
