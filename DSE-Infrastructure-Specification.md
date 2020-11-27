@@ -47,4 +47,4 @@ We are going to use Python packages to help testing.
  |Type checking	| mypy |
  | Version compatibility |	tox |
 # Detail Specifications
-[user guide and developer guide](https://falcon-computing.github.io/Merlin_DSE/build/html/index.html)
+[user guide and developer guide](https://falcon-computing.github.io/DSE/build/html/index.html)
