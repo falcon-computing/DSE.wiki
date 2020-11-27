@@ -47,10 +47,4 @@ We are going to use Python packages to help testing.
  |Type checking	| mypy |
  | Version compatibility |	tox |
 # Detail Specifications
-How to Use
-Module: Analyzer
-Module: Database
-Module: Design Space Processor
-Module: Evaluator
-Module: Explorer
-Module: Scheduler
+[user guide and developer guide](https://falcon-computing.github.io/Merlin_DSE/build/html/index.html)
