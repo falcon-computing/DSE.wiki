@@ -1,6 +1,6 @@
 
 # Goals
-This is the main page of Merlin DSE specifications
+This is the main page of DSE specifications
 # Assumptions
 * The DSE infra. targets to a self-contained Merlin project. The user provided execution commands must be working even we move the project folder to anywhere.
 *The target design space is composed of Merlin pragmas.
